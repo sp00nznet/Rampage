@@ -18,7 +18,6 @@
 #define NOOP(name) RECOMP_FUNC void name(uint8_t* rdram, recomp_context* ctx) { LOG_ONCE(#name); }
 
 // ---- Ignored functions that are still called ----
-NOOP(func_8002DA90)
 NOOP(func_8005DE4C)
 NOOP(func_8006AA80)
 NOOP(func_8006B290)

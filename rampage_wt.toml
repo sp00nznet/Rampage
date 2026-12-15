@@ -35,7 +35,6 @@ ignored = [
     "func_8006B570",
     "func_8006B318",
     "func_8005DE4C",
-    "func_8002DA90",
 ]
 stubs = [
     "stub_80000000",
